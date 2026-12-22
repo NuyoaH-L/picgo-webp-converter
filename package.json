@@ -1,0 +1,49 @@
+{
+  "name": "picgo-plugin-webp-converter",
+  "version": "0.1.0",
+  "description": "在上传前于本机将图片转换为 WebP 以减小体积（sharp / cwebp / ImageMagick 三引擎可切换，纯本地转换）",
+  "main": "dist/index.js",
+  "typings": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "keywords": [
+    "picgo",
+    "picgo-plugin",
+    "webp",
+    "image",
+    "compress",
+    "sharp",
+    "cwebp",
+    "imagemagick",
+    "local"
+  ],
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "license": "MIT",
+  "author": "salmon-xia && MiniMax-M4",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx scripts/dev-run.ts",
+    "test": "vitest run",
+    "lint": "eslint ."
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "@types/node": "^22.20.7",
+    "eslint": "^9.39.1",
+    "globals": "^16.5.0",
+    "picgo": "3.2.1",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.75.0",
+    "vitest": "^5.1.2"
+  },
+  "optionalDependencies": {
+    "sharp": "^0.35.6"
+  }
+}
